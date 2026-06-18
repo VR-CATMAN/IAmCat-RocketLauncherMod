@@ -1,0 +1,47 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.mdb
+
+# Release packages
+release/
+*.zip
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.csproj.user
+
+# Unity / dumped game files
+Library/
+Temp/
+Logs/
+Il2CppAssemblies/
+Decompiled/
+DummyDll/
+BepInEx/
+MelonLoader/
+UserData/
+Mods/
+
+# AssetBundle / third-party assets
+*.bundle
+*.unitypackage
+*.fbx
+*.obj
+*.wav
+*.mp3
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.psd
+
+# OS
+.DS_Store
+Thumbs.db
